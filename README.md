@@ -27,7 +27,7 @@ Pick them in Settings → Appearance. The app and the terminal are set separatel
 
 - Requires Orca 1.4.246 or later.
 - The terminal colors come from the Ubuntu palette in Ptyxis, the default Ubuntu 26.04 terminal. The app colors are original.
-- Unofficial. Not affiliated with or endorsed by Canonical. Ubuntu is a trademark of Canonical Ltd.
+- Not affiliated with or endorsed by Canonical. Ubuntu is a trademark of Canonical Ltd.
 
 ## Feedback
 
