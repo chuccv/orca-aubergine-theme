@@ -1,0 +1,57 @@
+{
+  "manifestVersion": 2,
+  "id": "ubuntu-theme",
+  "name": "Ubuntu 26 Terminal",
+  "version": "1.0.0",
+  "description": "Ubuntu 26 Terminal colors for the Orca terminal, with black, white and soft purple app themes.",
+  "license": "MIT",
+  "repository": "https://github.com/chuccv/orca-ubuntu-theme",
+  "icon": "assets/icon.png",
+  "cover": {
+    "path": "assets/cover.png",
+    "alt": "The same shell session in Ubuntu Terminal and in Orca, both on the Ubuntu aubergine background, above the 16 terminal colors."
+  },
+  "author": {
+    "name": "chuccv"
+  },
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "ubuntu-dark",
+        "title": "Ubuntu 26 Terminal Black",
+        "path": "themes/dark.json"
+      },
+      {
+        "id": "ubuntu-light",
+        "title": "Ubuntu 26 Terminal White",
+        "path": "themes/light.json"
+      },
+      {
+        "id": "ubuntu-purple",
+        "title": "Ubuntu 26 Terminal Soft Purple",
+        "path": "themes/purple.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "ubuntu-dark",
+        "title": "Ubuntu 26 Terminal",
+        "path": "terminal/dark.json"
+      },
+      {
+        "id": "ubuntu-black",
+        "title": "Ubuntu 26 Terminal Black",
+        "path": "terminal/black.json"
+      },
+      {
+        "id": "ubuntu-light",
+        "title": "Ubuntu 26 Terminal White",
+        "path": "terminal/light.json"
+      }
+    ]
+  }
+}
