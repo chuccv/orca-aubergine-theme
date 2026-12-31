@@ -1,11 +1,11 @@
 {
   "manifestVersion": 2,
   "id": "ubuntu-theme",
-  "name": "Ubuntu 26 Terminal",
-  "version": "1.0.0",
-  "description": "Ubuntu 26 Terminal colors for the Orca terminal, with black, white and soft purple app themes.",
+  "name": "Aubergine Terminal",
+  "version": "1.0.1",
+  "description": "Ubuntu 26.04 terminal colors for the Orca terminal, with black, white and soft purple app themes.",
   "license": "MIT",
-  "repository": "https://github.com/chuccv/orca-ubuntu-theme",
+  "repository": "https://github.com/chuccv/orca-aubergine-theme",
   "icon": "assets/icon.png",
   "cover": {
     "path": "assets/cover.png",
@@ -22,34 +22,34 @@
     "themes": [
       {
         "id": "ubuntu-dark",
-        "title": "Ubuntu 26 Terminal Black",
+        "title": "Aubergine Black",
         "path": "themes/dark.json"
       },
       {
         "id": "ubuntu-light",
-        "title": "Ubuntu 26 Terminal White",
+        "title": "Aubergine White",
         "path": "themes/light.json"
       },
       {
         "id": "ubuntu-purple",
-        "title": "Ubuntu 26 Terminal Soft Purple",
+        "title": "Aubergine Soft Purple",
         "path": "themes/purple.json"
       }
     ],
     "terminalThemes": [
       {
         "id": "ubuntu-dark",
-        "title": "Ubuntu 26 Terminal",
+        "title": "Aubergine Terminal",
         "path": "terminal/dark.json"
       },
       {
         "id": "ubuntu-black",
-        "title": "Ubuntu 26 Terminal Black",
+        "title": "Aubergine Black",
         "path": "terminal/black.json"
       },
       {
         "id": "ubuntu-light",
-        "title": "Ubuntu 26 Terminal White",
+        "title": "Aubergine White",
         "path": "terminal/light.json"
       }
     ]
